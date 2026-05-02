@@ -1,0 +1,29 @@
+Wytyczne dla pracy hybrydowej zespołów projektowych
+
+Niniejszy dokument określa zasady organizacji pracy hybrydowej dla pracowników
+wchodzących w skład zespołów projektowych. Obowiązuje od 15 lutego 2024 r.
+Uzupełnia ogólnofirmową Politykę pracy zdalnej (DOC-002, DOC-003) o wymagania
+specyficzne dla pracy projektowej.
+
+Dni wspólnej pracy stacjonarnej
+Każdy zespół projektowy zobowiązany jest do wyznaczenia co najmniej jednego
+stałego dnia w tygodniu, w którym wszyscy członkowie zespołu pracują stacjonarnie
+w siedzibie organizacji (tzw. „dzień kotwicy"). Dzień kotwicy ustala kierownik projektu
+w porozumieniu z zespołem i zatwierdza sponsor projektu.
+
+Spotkania projektowe
+Spotkania statusowe, przeglądy sprintu, retrospektywy i planowania odbywają się
+stacjonarnie lub w trybie hybrydowym z zapewnieniem pełnej jakości wideo
+i audio dla uczestników zdalnych. Spotkania nie mogą odbywać się w trybie
+wyłącznie audio podczas omawiania krytycznych decyzji projektowych.
+
+Dostępność i komunikacja
+Członkowie zespołu projektowego pracujący zdalnie są zobowiązani do utrzymywania
+statusu dostępności w firmowym komunikatorze przez cały czas pracy.
+Czas odpowiedzi na wiadomości od członków własnego zespołu nie powinien przekraczać
+15 minut w godzinach pracy.
+
+Dokumentacja projektowa
+Wszelka dokumentacja projektowa musi być przechowywana w centralnym repozytorium
+organizacji (nie na lokalnym dysku). Pracownik zdalny zobowiązany jest do codziennej
+synchronizacji plików roboczych z repozytorium przed zakończeniem pracy.

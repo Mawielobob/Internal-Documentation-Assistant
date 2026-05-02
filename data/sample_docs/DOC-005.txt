@@ -1,0 +1,32 @@
+Procedura bezpieczeństwa sprzętu służbowego
+
+Niniejsza procedura określa zasady użytkowania, przechowywania i ochrony sprzętu
+służbowego w organizacji. Obowiązuje wszystkich pracowników od 1 września 2023 r.
+
+Zasady ogólne
+Sprzęt służbowy (laptopy, telefony, tablety, akcesoria) jest własnością organizacji
+i może być używany wyłącznie do celów służbowych. Korzystanie ze sprzętu do celów
+prywatnych jest dopuszczalne wyłącznie w minimalnym zakresie i nie może naruszać
+bezpieczeństwa danych firmowych.
+
+Praca zdalna i transport sprzętu
+Pracownik transportujący sprzęt do miejsca pracy zdalnej zobowiązany jest do
+przewożenia laptopa wyłącznie w dedykowanej torbie ochronnej. Sprzęt nie może być
+pozostawiany w samochodzie bez nadzoru przez czas dłuższy niż 30 minut.
+Zgubienie lub kradzież sprzętu należy niezwłocznie zgłosić do działu IT oraz
+bezpośredniego przełożonego, nie później niż w ciągu 2 godzin od stwierdzenia zdarzenia.
+
+Zabezpieczenie dostępu
+Ekran komputera służbowego musi być blokowany każdorazowo po opuszczeniu stanowiska
+pracy, nawet na krótki czas. Wymagane jest korzystanie z silnego hasła (min. 12 znaków,
+wielkie i małe litery, cyfry, znak specjalny) lub uwierzytelniania biometrycznego.
+Logowanie do zasobów organizacji z urządzeń nieserwijsowanych przez dział IT jest zabronione.
+
+Sieć i VPN
+Podczas pracy zdalnej wymagane jest aktywne połączenie VPN przez cały czas korzystania
+z zasobów firmowych. Korzystanie z publicznych sieci Wi-Fi bez VPN jest surowo
+zabronione i może skutkować postępowaniem dyscyplinarnym.
+
+Uszkodzenia i serwis
+Wszelkie uszkodzenia sprzętu należy zgłaszać do działu IT poprzez system ticketowy.
+Samodzielne naprawy lub modyfikacje sprzętu są niedopuszczalne.

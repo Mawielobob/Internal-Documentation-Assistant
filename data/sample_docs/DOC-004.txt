@@ -1,0 +1,28 @@
+Zasady pracy zdalnej w Dziale Obsługi Klienta
+
+Niniejszy dokument uszczegóławia zasady pracy zdalnej dla pracowników Działu Obsługi
+Klienta (DOK). Dokument obowiązuje od 1 maja 2024 r. i stanowi uzupełnienie
+polityki ogólnej (DOC-002, DOC-003) o wymagania specyficzne dla DOK.
+
+Ograniczenia wymiaru pracy zdalnej w DOK
+Ze względu na specyfikę obsługi klienta, pracownicy Działu Obsługi Klienta mogą
+wykonywać pracę zdalną przez maksymalnie 2 dni robocze w tygodniu.
+Regulacja ta stanowi wyjątek od ogólnofirmowej normy 4 dni tygodniowo i wynika
+z konieczności zapewnienia ciągłości obsługi w kanale stacjonarnym.
+
+Harmonogram obecności
+Kierownik DOK ustala tygodniowy grafik dyżurów stacjonarnych z co najmniej tygodniowym
+wyprzedzeniem. Pracownicy nie mogą samodzielnie zamieniać się dniami zdalnej
+i stacjonarnej bez zgody kierownika.
+
+Wymagania sprzętowe i łączności
+Pracownik DOK w trybie zdalnym zobowiązany jest do posiadania stabilnego łącza
+internetowego o przepustowości co najmniej 25 Mb/s (download). Wymagane jest
+korzystanie ze służbowego zestawu słuchawkowego (headset) do obsługi połączeń
+telefonicznych i wideokonferencji.
+
+Czas reakcji
+Pracownik zdalny DOK zobowiązany jest do odbierania połączeń służbowych i wiadomości
+w systemie ticketowym w czasie nie dłuższym niż 5 minut w ustalonych godzinach pracy.
+Niedostępność trwająca ponad 15 minut bez uprzedniego zgłoszenia jest traktowana
+jako nieobecność nieusprawiedliwiona.

@@ -1,0 +1,25 @@
+Aktualizacja zasad pracy zdalnej 2024
+
+Niniejszy dokument aktualizuje i zastępuje wybrane postanowienia Polityki pracy zdalnej
+(DOC-002) w zakresie wymiaru dni pracy zdalnej oraz wymagań technicznych.
+Dokument obowiązuje od 1 marca 2024 r. Pozostałe postanowienia DOC-002
+zachowują moc obowiązującą.
+
+Wymiar pracy zdalnej (obowiązujący)
+Każdy pracownik uprawniony do pracy zdalnej może wykonywać ją przez maksymalnie
+4 dni robocze w tygodniu. Co najmniej 1 dzień roboczy w tygodniu pracownik
+zobowiązany jest świadczyć pracę stacjonarnie w siedzibie organizacji.
+Zmiana wymiaru z 3 na 4 dni jest efektem przeglądu efektywności pracy hybrydowej
+przeprowadzonego w 2023 r.
+
+Wymagania techniczne (zaktualizowane)
+Pracownik wykonujący pracę zdalną zobowiązany jest do korzystania wyłącznie ze sprzętu
+służbowego dostarczonego przez organizację. Dopuszcza się używanie prywatnego monitora
+jako ekranu dodatkowego, o ile komputer pozostaje firmowy.
+Połączenie z zasobami organizacji odbywa się wyłącznie przez VPN. Korzystanie
+z publicznych sieci Wi-Fi bez aktywnego VPN jest zabronione.
+
+Kontrola i raportowanie
+Przełożony ma prawo do weryfikacji dostępności pracownika zdalnego w godzinach pracy,
+np. poprzez systemy komunikacji wewnętrznej. Pracownicy raportują postęp prac
+zgodnie z ustaleniami zespołowymi, nie rzadziej niż raz dziennie.
